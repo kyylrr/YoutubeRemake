@@ -1,40 +1,16 @@
-# YoutubeRemake
-Wow, this project was something else. Through remaking the youtube page, I learned a bunch of different HTML and CSS techniques. Huge shoutout to SuperSimpleDev for providing the course
-I learned:
-  HTML 
-    importing google fonts
-    referencing stylesheets to css pages
-    what divs are
-    the html structure
-    input/text boxes
-    buttons
-    special character
+# YouTube Homepage Remake
 
-  CSS:
-    margin
-    width
-    font size weight style
-    height
-    display
-    inline block
-    block
-    border radius
-    position
-    color
-    grid templates
-    column and row gaps
-    dynamic media
-    flex
-    flex boxes
-    z index
-    padding
-    justify and align
-    cursor pointer
-    flex direction
-    space between
-    border style width and color
-    flex shrink
-    box shadow
-    posiiton relative and absolute
-    
-    
+YouTube's homepage rebuilt from scratch in plain HTML and CSS, following SuperSimpleDev's course.
+
+## What's here
+- `index.html`: the full homepage (header, sidebar, video grid)
+- `flexbox.html`, `grid.html`, `position.html`: practice pages for each layout technique
+- `Styles/`: one stylesheet per section
+
+## What I learned
+- **Layout:** Flexbox, CSS Grid with column and row gaps, relative and absolute positioning, z-index
+- **Responsive design:** media queries so the video grid changes column count with screen width
+- **Details:** Google Fonts, box shadows, border radius, hover states
+
+## Run it
+Open `index.html` in a browser.
